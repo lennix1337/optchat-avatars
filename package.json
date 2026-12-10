@@ -1,0 +1,8 @@
+{
+  "name": "optchat-avatars",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "scripts": { "render": "node render.mjs" },
+  "devDependencies": { "sharp": "^0.34.0" }
+}
