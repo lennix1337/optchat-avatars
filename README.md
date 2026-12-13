@@ -1,12 +1,12 @@
 # optchat-avatars
 
-Free avatars for Slack bots: Jarvis (general assistant), Dara (health/dental product) and Nexo (developer tooling).
+Free avatars for Slack bots: Jarvis (general assistant), Dara (health/dental product), Nexo (developer tooling) and Forja (agent harness and tools).
 Each avatar is a hand-written SVG with a 512×512 PNG rendered from it. They were made for the multi-bot mode of
 [pi-optchat](https://github.com/lennix1337/pi-optchat), but any Slack app or chat bot can use them.
 
-| Jarvis | Dara | Nexo |
-|---|---|---|
-| <img src="jarvis.png" width="128"> | <img src="dara.png" width="128"> | <img src="nexo.png" width="128"> |
+| Jarvis | Dara | Nexo | Forja |
+|---|---|---|---|
+| <img src="jarvis.png" width="128"> | <img src="dara.png" width="128"> | <img src="nexo.png" width="128"> | <img src="forja.png" width="128"> |
 
 ## Use in Slack
 
