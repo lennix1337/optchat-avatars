@@ -1,12 +1,18 @@
 # optchat-avatars
 
-Free avatars for Slack bots: Jarvis (general assistant), Dara (health/dental product), Nexo (developer tooling) and Forja (agent harness and tools).
+Free avatars for Slack bots: Jarvis (general assistant), Dara (health/dental product), Nexo (developer tooling), Forja (agent harness and tools),
+Lojas (shops and ads), Gamepad (games), Revisor (code reviewer), Bento and Íris (counsellors: one asks for proof, one weighs the customer’s side) and
+Ajudante (helper with no fixed area).
 Each avatar is a hand-written SVG with a 512×512 PNG rendered from it. They were made for the multi-bot mode of
 [pi-optchat](https://github.com/lennix1337/pi-optchat), but any Slack app or chat bot can use them.
 
 | Jarvis | Dara | Nexo | Forja |
 |---|---|---|---|
 | <img src="jarvis.png" width="128"> | <img src="dara.png" width="128"> | <img src="nexo.png" width="128"> | <img src="forja.png" width="128"> |
+
+| Lojas | Gamepad | Revisor | Bento | Íris | Ajudante |
+|---|---|---|---|---|---|
+| <img src="lojas.png" width="128"> | <img src="gamepad.png" width="128"> | <img src="revisor.png" width="128"> | <img src="bento.png" width="128"> | <img src="iris.png" width="128"> | <img src="ajudante.png" width="128"> |
 
 ## Use in Slack
 
@@ -35,7 +41,10 @@ takes the same fields under `slack.persona`. See the pi-optchat README, section 
 { "name": "Nexo", "icon": "https://raw.githubusercontent.com/lennix1337/optchat-avatars/main/nexo.png" }
 ```
 
-Pin a commit instead of `main` in the URL if you want the image never to change.
+In the crew of a profile, the same URL goes in the header of `crew/<name>/charter.md`, as `icon:`.
+
+Pin a commit instead of `main` in the URL if you want the image never to change. Slack keeps its own copy of
+an icon, so publish a changed face under a new URL.
 
 ## Edit or add an avatar
 
