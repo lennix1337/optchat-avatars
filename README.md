@@ -3,7 +3,7 @@
 Free avatars for Slack bots: Jarvis (general assistant), Dara (health/dental product), Nexo (developer tooling), Forja (agent harness and tools),
 Lojas (shops and ads), Gamepad (games), Revisor (code reviewer), Bento and Íris (counsellors: one asks for proof, one weighs the customer’s side) and
 Ajudante (helper with no fixed area).
-Rika (coordinator, a VRM character) is a PNG only: a render of `models/rika.vrm` from
+Rika (coordinator, a VRM character) is a PNG only: a render of `models/neve.vrm` from
 [pi-avatar](https://github.com/lennix1337/pi-avatar), from VRoid's AvatarSample_B. Every other avatar is a hand-written SVG with a 512×512 PNG rendered from it. They were made for the multi-bot mode of
 [pi-optchat](https://github.com/lennix1337/pi-optchat), but any Slack app or chat bot can use them.
 
